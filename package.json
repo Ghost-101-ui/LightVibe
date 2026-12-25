@@ -1,0 +1,21 @@
+{
+  "name": "lumen",
+  "private": true,
+  "version": "0.1.0",
+  "description": "LUMEN - Let your screen feel the music.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build:packages && npm run build --workspace @lumen/desktop",
+    "build:packages": "npm run build --workspace @lumen/shared-types && npm run build --workspace @lumen/color-engine && npm run build --workspace @lumen/audio-engine && npm run build --workspace @lumen/reactive-engine && npm run build --workspace @lumen/theme-engine && npm run build --workspace @lumen/ui",
+    "desktop:dev": "npm run tauri:dev --workspace @lumen/desktop",
+    "desktop:build": "npm run tauri:build --workspace @lumen/desktop",
+    "desktop:build:exe": "npm run tauri:build --workspace @lumen/desktop -- --no-bundle",
+    "typecheck": "npm run build:packages && npm run typecheck --workspace @lumen/desktop"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

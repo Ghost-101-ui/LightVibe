@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "LUMEN",
+  "version": "0.1.0",
+  "identifier": "app.lumen.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "security": {
+      "csp": null
+    },
+    "windows": [
+      {
+        "label": "main",
+        "title": "LUMEN",
+        "width": 1120,
+        "height": 720,
+        "minWidth": 860,
+        "minHeight": 620,
+        "decorations": true,
+        "transparent": false,
+        "resizable": true,
+        "center": true
+      },
+      {
+        "label": "overlay",
+        "title": "LUMEN Border",
+        "url": "index.html?window=overlay",
+        "fullscreen": true,
+        "decorations": false,
+        "transparent": true,
+        "backgroundColor": "#00000000",
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": true,
+        "shadow": false,
+        "resizable": false
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": []
+  }
+}

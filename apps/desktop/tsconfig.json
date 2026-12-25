@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@lumen/shared-types": ["../../packages/shared-types/src"],
+      "@lumen/color-engine": ["../../packages/color-engine/src"],
+      "@lumen/reactive-engine": ["../../packages/reactive-engine/src"],
+      "@lumen/audio-engine": ["../../packages/audio-engine/src"]
+    }
+  },
+  "include": ["src"],
+  "references": []
+}
